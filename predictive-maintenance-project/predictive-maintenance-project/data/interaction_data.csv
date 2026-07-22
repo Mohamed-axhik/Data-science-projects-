@@ -1,0 +1,11 @@
+Machine_Type,Failure Type,Usage_Count
+L,TWF,45
+L,OSF,30
+M,HDF,40
+M,PWF,25
+H,TWF,20
+H,OSF,44
+L,HDF,35
+M,TWF,60
+H,PWF,36
+L,RNF,22

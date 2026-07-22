@@ -1,0 +1,6 @@
+Failure Type,Description,Action,Spare Part
+TWF,Tool worn beyond safe limit causing degraded cutting performance and surface defects,Replace cutting tool insert,Tool Insert (Carbide)
+HDF,Insufficient heat dissipation causing excess process temperature and thermal stress,Inspect and clean cooling/ventilation system,Cooling Fan / Heat Sink
+PWF,Power supplied to the machine is outside the safe operating range for the given load,Check power supply unit and voltage regulator,Power Supply Unit
+OSF,Torque and tool wear combination exceeds the machine strain tolerance for its product type,Inspect spindle and reduce load parameters,Spindle Bearing
+RNF,Failure with no clear identifiable pattern simulating unpredictable real world faults,General diagnostic inspection,N/A
